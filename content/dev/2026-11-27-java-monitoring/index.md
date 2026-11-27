@@ -185,7 +185,7 @@ public class OrderStats implements OrderStatsMBean {
 }
 ~~~
 MBean에서는 함수이름이 곧 속성이름이 됩니다.  
-그래서 예시의 MBean에서는 `getCount` -> `Count`라는 속성이 있고, 반환 타입이 `int`이므로 속성의 타입도 `int, 그리고 getter만 있고 setter가 없으므로 읽기 전용 속성이라고 해석할 수 있습니다.  
+그래서 예시의 MBean에서는 `getCount` -> `Count`라는 속성이 있고, 반환 타입이 `int`이므로 속성의 타입도 `int`, 그리고 getter만 있고 setter가 없으므로 읽기 전용 속성이라고 해석할 수 있습니다.  
 
 그리고 `resetCount`의 경우 MBean객체의 관리 작업이라고 생각하시면 됩니다.  
 
